@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Problems &amp; Results · Mathinfty</title><meta name="description" content="Mathematical preprints with full proofs, from probability and optimal transport to combinatorics and polynomial inequalities.">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg?v=2"><link rel="stylesheet" href="results.css"></head>
+<body id="top"><div class="sky"><header class="sitehead"><a class="logo" href="index.html"><img src="mark.svg?v=2" alt="">Mathinfty</a><nav><a href="index.html">Papers</a><a href="problems.html" aria-current="page">Problems &amp; Results</a><a href="#about" id="info">About</a><a href="https://github.com/mathinfty">GitHub ↗</a></nav></header>
+<section><div><h1>Problems <em>&amp; Results</em></h1>
+<p>Trace each question to its source, read the result and see exactly which steps were checked in Lean.</p></div><img src="curve.svg?v=2" alt=""></section></div>
+<main><div class="rail"><div class="sticky"><h2>On this page</h2><nav aria-label="Paper index">
+<a href="#thresholds"><b>01</b>Appell thresholds</a>
+<a href="#freeprofile"><b>02</b>Hermite contraction</a>
+<a href="#rates"><b>03</b>Finite-degree gap</a>
+<a href="#stability"><b>04</b>Uniform stability</a>
+<a href="#stars"><b>05</b>Two-coloured stars</a>
+<a href="#thorin"><b>06</b>Thorin laws</a>
+<a href="#sharp-transport"><b>07</b>Sharp transport bounds</a>
+<a href="#quadratic-range"><b>08</b>Support sizes on the line</a>
+<a href="#euclidean-range"><b>09</b>Euclidean range</a>
+<a href="#gaussian-radon-partitions"><b>10</b>Gaussian Radon partitions</a>
+<a href="#monotone-paths"><b>11</b>Higher convex orders</a>
+<a href="#coefficientwise-comparison"><b>12</b>Coefficient comparison</a>
+<a href="#smooth-monotone-paths"><b>13</b>Smooth monotone paths</a></nav></div></div>
+<div class="reading"><div class="note"><p>Dates refer to the cited versions. “Follow-up” marks a question developed in the paper from earlier results. The summaries describe preprint claims and the scope of the linked code. Lean checks formal statements under their stated assumptions. It cannot establish historical priority.</p></div>
+<form role="search"><label><input type="search" aria-label="Search authors, questions and papers" placeholder="Search authors, questions or papers"></label>
+<select aria-label="Lean coverage"><option value="">All Lean coverage</option><option value="0">Main results in Lean</option><option value="1">Selected steps in Lean</option><option value="2">No Lean proof</option></select><output aria-live="polite">13 papers</output></form>
+<div id="empty" hidden>No matching papers. <button type="reset" id="clear">Clear filters</button></div>
+<article data-topic="Polynomials" id="thresholds" data-level="1">
+<div class="meta"><span>01 &nbsp; Polynomials</span><small>Conjecture 6.1</small></div>
+<h2><a href="papers/thresholds.pdf">Real-zero thresholds for Appell polynomials and finite free powers</a></h2>
+<h3>Problem</h3><p>In 2026, Alkan and Anaç asked whether the time beyond which all zeros of a probabilistic Appell polynomial are real grows linearly with its degree for every non-Gaussian law under their hypotheses. Shmalo proved a linear upper bound and asked for the general lower bound.</p>
+<div class="refs"><a href="https://as-proceeding.com/index.php/ijanser/article/download/3309/3143/6384#page=11">Alkan &amp; Anaç · 2026 · Conj. 6.1 ↗</a> <a href="https://github.com/yspennstate/uniform-root-bounds-in-the-finite-free-central-limit-theorem/blob/1cde7a20438a701cb523aea041d05e176fc99e49/uniform-root-bounds-in-the-finite-free-central-limit-theorem.tex#L597-L605">Shmalo · 2026 · Problem 4 ↗</a></div>
+<h3>Result</h3><p>The paper supplies the lower bound for positive real time. Together the bounds give linear growth. At integer times the threshold can instead stay at one. The best universal constant for the fixed-law asymptotic bound remains open here.</p>
+<div class="scope"><h3>Selected steps in Lean</h3><p>Lean proves two-sided threshold bounds for formal coefficient data and linear growth for a fixed series under a growth condition. The probability interpretation, sharper finite-degree factor, optimality and integer classification use written proofs.</p><div class="refs"><a href="https://github.com/mathinfty/appell-thresholds/blob/a812904b45094f249318aa1bebc17990aa4a1bf4/Statements.lean">Threshold statements ↗</a> <a href="https://github.com/mathinfty/appell-thresholds/blob/a812904b45094f249318aa1bebc17990aa4a1bf4/verification.txt">Verification log ↗</a></div></div>
+<div class="end"><a href="papers/thresholds.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/appell-thresholds">Repository ↗</a> <a href="#thresholds">Permalink #</a></div>
+</article>
+<article data-topic="Free probability" id="freeprofile" data-level="1">
+<div class="meta"><span>02 &nbsp; Free probability</span><small>Open problem 1</small></div>
+<h2><a href="papers/freeprofile.pdf">Quadratic transport expansions for free and finite free sums</a></h2>
+<h3>Problem</h3><p>Shmalo (2026) asked how large a ball around the Hermite roots still contracts in one normalized finite free self-convolution. Hashemi and Hyun (2026) also asked how many iterations bring arbitrary standardized inputs into a prescribed neighborhood.</p>
+<div class="refs"><a href="https://github.com/yspennstate/uniform-root-bounds-in-the-finite-free-central-limit-theorem/blob/1cde7a20438a701cb523aea041d05e176fc99e49/uniform-root-bounds-in-the-finite-free-central-limit-theorem.tex#L597-L605">Shmalo · 2026 · Problem 1 ↗</a> <a href="https://arxiv.org/pdf/2609.10367v1#page=38">Hashemi &amp; Hyun · 2026 · Q. 8.5 ↗</a></div>
+<h3>Result</h3><p>For each fixed contraction factor 1/√2 &lt; q &lt; 1, the largest radius is √n times an explicit function of q, up to a bounded error. Combining this with Shmalo’s entrance estimate gives 2 log₂ n + O(1) steps for that ball. The endpoint q = 1/√2 is excluded. The paper also gives quantile expansions for free sums and ordered roots.</p>
+<div class="scope"><h3>Selected steps in Lean</h3><p>Section 7 formalizes positivity of the partition recursion and bounds on exterior root counts under weighted-site, product and interlacing assumptions. The analytic hypotheses, quantile limits and radius theorem are proved on paper.</p><div class="refs"><a href="https://github.com/mathinfty/semicircle-transport/blob/8ff6188beaeead465facfb2e3f476c972a69f147/ExteriorCount.lean">ExteriorCount.lean ↗</a> <a href="https://github.com/mathinfty/semicircle-transport/blob/8ff6188beaeead465facfb2e3f476c972a69f147/verification.txt">Verification log ↗</a></div></div>
+<div class="end"><a href="papers/freeprofile.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/semicircle-transport">Repository ↗</a> <a href="#freeprofile">Permalink #</a></div>
+</article>
+<article data-topic="Free probability" id="rates" data-level="0">
+<div class="meta"><span>03 &nbsp; Free probability</span><small>Follow-up question</small></div>
+<h2><a href="papers/rates.pdf">The finite-degree gap in finite free contraction</a></h2>
+<h3>Problem</h3><p>Hashemi and Hyun (2026) asked for a positive stability constant in each degree. The companion stability paper found the limiting rescaled constant. This paper asks a further question. How fast does the optimal constant approach that limit?</p>
+<div class="refs"><a href="https://arxiv.org/pdf/2609.10367v1#page=36">Hashemi &amp; Hyun · 2026 · Eq. (100) ↗</a> <a href="papers/stability.pdf">Companion stability paper · 2026 ↗</a></div>
+<h3>Result</h3><p>The difference between n times the optimal constant and 4 − 2√3 has exact order 1/√n. Multiplying this gap by √n gives a maximum attained only at degree three. The one-sided refinements do not determine a full asymptotic expansion.</p>
+<div class="scope"><h3>Main results in Lean</h3><p>Lean checks both bounds, the optimal upper constant for the normalized gap and its equality case in HHS.rate_bound, HHS.rate_greatest and HHS.rate_equality. The proof uses the companion stability formalization.</p><div class="refs"><a href="https://github.com/mathinfty/finite-free-rates/blob/2bf979ab51d0acf8f2f3bc661ac6ae04662fd6d6/Rate.lean">Rate.lean ↗</a> <a href="https://github.com/mathinfty/finite-free-rates/blob/2bf979ab51d0acf8f2f3bc661ac6ae04662fd6d6/verification.txt">Verification log ↗</a></div></div>
+<div class="end"><a href="papers/rates.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/finite-free-rates">Repository ↗</a> <a href="#rates">Permalink #</a></div>
+</article>
+<article data-topic="Free probability" id="stability" data-level="0">
+<div class="meta"><span>04 &nbsp; Free probability</span><small>Conjecture 8.1</small></div>
+<h2><a href="papers/stability.pdf">The sharp uniform constant for finite free contraction</a></h2>
+<h3>Problem</h3><p>Hashemi and Hyun (2026) proved the cubic case. For every degree n ≥ 3, does the derivative of the finite free root map contract uniformly away from translations and common dilation, after accounting for the two input variances?</p>
+<div class="refs"><a href="https://arxiv.org/pdf/2609.10367v1#page=36">Hashemi &amp; Hyun · 2026 · Conj. 8.1 ↗</a></div>
+<h3>Result</h3><p>For two simple real-rooted inputs the paper proves the conjectured estimate with coefficient (4 − 2√3)/n. No larger numerator works in every degree. The optimal coefficient in a particular degree can be larger.</p>
+<div class="scope"><h3>Main results in Lean</h3><p>Lean checks the original stability predicate, the uniform bound and its optimality, the limit and infimum of the rescaled constants, and the Fisher and Stam remainders. The rate observation at the end of Section 4 is a written argument.</p><div class="refs"><a href="https://github.com/mathinfty/finite-free-stability/blob/7a71ca5c654d8c5c42e83f480a251e0fc19f2785/Statements.lean">Statement index ↗</a> <a href="https://github.com/mathinfty/finite-free-stability/blob/7a71ca5c654d8c5c42e83f480a251e0fc19f2785/verification.txt">Verification log ↗</a></div></div>
+<div class="end"><a href="papers/stability.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/finite-free-stability">Repository ↗</a> <a href="#stability">Permalink #</a></div>
+</article>
+<article data-topic="Combinatorics" id="stars" data-level="1">
+<div class="meta"><span>05 &nbsp; Combinatorics</span><small>Question 3</small></div>
+<h2><a href="papers/stars.pdf">Fixed-density semi-inducibility of all two-coloured stars</a></h2>
+<h3>Problem</h3><p>Balogh, Lidický, Mubayi, Pfender and Volec (2026) asked whether their candidate graph families attain the largest limiting density of a star with a red and b blue edges at every prescribed red edge density. Deng and Hou completed the four-vertex case in 2026.</p>
+<div class="refs"><a href="https://arxiv.org/pdf/2601.03433#page=6">Balogh et al. · 2026 · Q. 3 ↗</a> <a href="https://arxiv.org/pdf/2606.23351">Deng &amp; Hou · 2026 ↗</a></div>
+<h3>Result</h3><p>The paper answers yes for every positive a and b. It reduces the maximum to a one-variable problem and describes the transition from a split graph to a clique. The general minimum and exact finite-graph optimizers are outside its scope.</p>
+<div class="scope"><h3>Selected steps in Lean</h3><p>Lean checks three estimates in Sections 5 and 8. They cover the factored curvature bound, the last-step sign under its scalar hypotheses and positivity of a rescaled expression. The graphon reduction, global optimization, stability and limiting argument are written proofs.</p><div class="refs"><a href="https://github.com/mathinfty/two-colour-stars/blob/d852e135b9192bff4163ee8050b9b3bf49cfd513/StarChecks.lean">StarChecks.lean ↗</a></div></div>
+<div class="end"><a href="papers/stars.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/two-colour-stars">Repository ↗</a> <a href="#stars">Permalink #</a></div>
+</article>
+<article data-topic="Probability" id="thorin" data-level="2">
+<div class="meta"><span>06 &nbsp; Probability</span><small>Remark 5(b) and Conjecture 2</small></div>
+<h2><a href="papers/thorin.pdf">Sharp stochastic orders for beta-prime Thorin laws and powers of Tricomi functions</a></h2>
+<h3>Problem</h3><p>Ferreira and Simon (2021 preprint, 2023 journal article) asked about stochastic comparison of normalized beta-prime Thorin laws at b = 1/2. They also conjectured a necessary and sufficient condition for complete monotonicity of a doubling quotient of Tricomi functions.</p>
+<div class="refs"><a href="https://arxiv.org/pdf/2108.09244v2#page=14">Ferreira &amp; Simon · Remark 5(b) ↗</a> <a href="https://arxiv.org/pdf/2108.09244v2#page=26">Conjecture 2 ↗</a> <a href="https://doi.org/10.5281/zenodo.24686469">Kao · 2026 · Counterexamples ↗</a></div>
+<h3>Result</h3><p>The paper settles the comparison and identifies sharp thresholds for likelihood-ratio order (b ≤ 1/2) and ordinary stochastic order (b ≤ 1), with b positive. It proves the sufficient direction of Conjecture 2. Earlier counterexamples disprove unrestricted necessity. The optimal upper endpoint for fixed parameters remains undetermined here.</p>
+<div class="scope"><h3>No Lean proof</h3><p>The repository contains written proofs and a Python script with exact rational checks and numerical tests. These tests cover particular identities and examples. They do not verify the general theorems.</p><div class="refs"><a href="https://github.com/mathinfty/thorin-orders/blob/4c3e922d046e8c01a2b103d2b8e628679a50c4c5/checks.py">Python checks ↗</a></div></div>
+<div class="end"><a href="papers/thorin.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/thorin-orders">Repository ↗</a> <a href="#thorin">Permalink #</a></div>
+</article>
+<article data-topic="Transport" id="sharp-transport" data-level="0">
+<div class="meta"><span>07 &nbsp; Transport</span><small>Sharpness and extensions</small></div>
+<h2><a href="papers/sharp-transport.pdf">Sharp Wasserstein–Zolotarev inequalities on the line</a></h2>
+<h3>Problem</h3><p>Rio (2009) gave bounds comparing Wasserstein and Zolotarev distances. Are the constants optimal at noninteger orders between one and three? The paper also asks how the derivative bound in Bobkov’s interval comparison affects the best constant.</p>
+<div class="refs"><a href="https://doi.org/10.1214/08-AIHP187">Rio · 2009 · Thm. 3.1 ↗</a> <a href="https://www-users.cse.umn.edu/~bobko001/preprints/Zolotarev-type.distances.2.pdf">Bobkov · 2025 · Thm. 1.3 ↗</a> <a href="https://github.com/xarryzero/information-retention/blob/da3acb76c56e7fb546185c63726e61e9eb8cbbb3/papers/04-RioInequality/Note.pdf">Zhang &amp; Zhao · 2026 ↗</a> <a href="https://github.com/blakestone-x/math/blob/16b1da32f3db2d7d8dbf8f50fb9ed6e8ad5d6422/Analysis/Morgenshtern-Candes-Sharp-Positive-Superresolution-20261226/Moments/Rio/line.tex#L11-L38">Related 2026 proof ↗</a></div>
+<h3>Result</h3><p>The paper proves sharpness for 1 &lt; r &lt; 2 and 2 &lt; r &lt; 3, even for equal-size samples. It gives quantitative remainders, quadratic bounds and the critical derivative scale. Zhang and Zhao established the unrestricted integer result. A separate 2026 manuscript obtains the same fractional constants.</p>
+<div class="scope"><h3>Main results in Lean</h3><p>The statement index covers the integer comparison and Theorems 1.1–1.8, including the centered quadratic bounds, directional comparisons and scale dependence. Separate files treat equal-size empirical examples and translation to an arbitrary common mean.</p><div class="refs"><a href="https://github.com/mathinfty/wasserstein-zolotarev/blob/fa8d23044068192b8571b274a3e11e1a59a5d0eb/check/Statements.lean">Statements ↗</a> <a href="https://github.com/mathinfty/wasserstein-zolotarev/blob/fa8d23044068192b8571b274a3e11e1a59a5d0eb/check/Empirical.lean">Empirical laws ↗</a> <a href="https://github.com/mathinfty/wasserstein-zolotarev/blob/fa8d23044068192b8571b274a3e11e1a59a5d0eb/check/Translation.lean">Translation ↗</a></div></div>
+<div class="end"><a href="papers/sharp-transport.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/wasserstein-zolotarev">Repository ↗</a> <a href="#sharp-transport">Permalink #</a></div>
+</article>
+<article data-topic="Transport" id="quadratic-range" data-level="0">
+<div class="meta"><span>08 &nbsp; Transport</span><small>Follow-up question</small></div>
+<h2><a href="papers/quadratic-range.pdf">The range of the second Zolotarev distance and minimum support sizes</a></h2>
+<h3>Problem</h3><p>The companion 2026 paper gives sharp endpoints when both variances and the quadratic transport cost are fixed. This paper asks which intermediate values of the second Zolotarev distance occur on the line and how many atoms each requires. Zhang and Zhao (2026) considered a different support problem about approaching a sharp ratio.</p>
+<div class="refs"><a href="papers/sharp-transport.pdf">Companion bounds · 2026 · Thm. 1.3 ↗</a> <a href="https://github.com/xarryzero/information-retention/blob/da3acb76c56e7fb546185c63726e61e9eb8cbbb3/papers/04-RioInequality/Note.pdf">Zhang &amp; Zhao · 2026 · Thm. 2 ↗</a></div>
+<h3>Result</h3><p>For centered laws with positive variances V and U, write h = (V + U − W₂²)/2. When 0 &lt; h &lt; √(VU), the range includes its lower endpoint and excludes its upper endpoint. The minimum total support size is four at the minimum, five strictly between the minimum and an explicit interior threshold and six from that threshold onward. The paper also fixes one two-point law.</p>
+<div class="scope"><h3>Main results in Lean</h3><p>Lean checks the attainable interval, constructions and obstructions for two-point laws, the fixed-law range and the minimum support count. The proof imports the companion endpoint estimates.</p><div class="refs"><a href="https://github.com/mathinfty/zolotarev-range/blob/69821e14016b8ed261776c49a32c9ed9687b1423/lean/QuadraticRange.lean">QuadraticRange.lean ↗</a> <a href="https://github.com/mathinfty/zolotarev-range/blob/69821e14016b8ed261776c49a32c9ed9687b1423/audit/verify.log">Verification log ↗</a></div></div>
+<div class="end"><a href="papers/quadratic-range.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/zolotarev-range">Repository ↗</a> <a href="#quadratic-range">Permalink #</a></div>
+</article>
+<article data-topic="Transport" id="euclidean-range" data-level="0">
+<div class="meta"><span>09 &nbsp; Transport</span><small>Follow-up question</small></div>
+<h2><a href="papers/euclidean-range.pdf">The range of the second Zolotarev distance in Euclidean space</a></h2>
+<h3>Problem</h3><p>Bołbotowski and Bouchitté (2025) proved sharp Euclidean comparisons. This 2026 paper asks for the exact range of the second Zolotarev distance after fixing both second moments and the quadratic transport cost for centered laws. Does higher dimension change endpoint attainment?</p>
+<div class="refs"><a href="https://arxiv.org/pdf/2511.00232">Bołbotowski &amp; Bouchitté · 2025 ↗</a> <a href="papers/quadratic-range.pdf">One-dimensional range · 2026 ↗</a></div>
+<h3>Result</h3><p>In every finite dimension of at least two, the range is a closed interval. Each value occurs with at most two atoms per law, even when the first such law is prescribed. The formulas include vanishing variances and both boundary cases.</p>
+<div class="scope"><h3>Main results in Lean</h3><p>Lean checks the universal bounds, quadratic transport duality, feasibility, the closed interval and the two-point constructions. It also covers the sharp remainder when only the sum of the variances and the transport cost are fixed.</p><div class="refs"><a href="https://github.com/mathinfty/euclidean-zolotarev/blob/627e8cb236c448a1da49d23ae28970af489bb0a3/lean/EuclideanRange.lean">EuclideanRange.lean ↗</a> <a href="https://github.com/mathinfty/euclidean-zolotarev/blob/627e8cb236c448a1da49d23ae28970af489bb0a3/audit/verify.log">Verification log ↗</a></div></div>
+<div class="end"><a href="papers/euclidean-range.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/euclidean-zolotarev">Repository ↗</a> <a href="#euclidean-range">Permalink #</a></div>
+</article>
+<article data-topic="Probability" id="gaussian-radon-partitions" data-level="1">
+<div class="meta"><span>10 &nbsp; Probability</span><small>Two conjectures</small></div>
+<h2><a href="papers/gaussian-radon-partitions.pdf">Strict log-concavity of Gaussian Radon partition probabilities</a></h2>
+<h3>Problem</h3><p>Chan, Kalai, Narayanan, Ter-Saakov and White (2025) asked whether the probability that two prescribed groups of Gaussian points have intersecting convex hulls is log-concave in the group size. White (2025) asked whether it increases strictly as the sizes approach balance.</p>
+<div class="refs"><a href="https://arxiv.org/pdf/2507.01353#page=16">Chan et al. · 2025 · Conj. 7.2 ↗</a> <a href="https://arxiv.org/pdf/2507.05449#page=13">White · 2025 · Conj. 3.9 ↗</a></div>
+<h3>Result</h3><p>For n ≥ d + 2 independent points from a common nonsingular Gaussian law in dimension d ≥ 1, the manuscript proves strict log-concavity and strict increase up to the middle. This extends the original log-concavity result for n = d + 2.</p>
+<div class="scope"><h3>Selected steps in Lean</h3><p>Lean proves conditional implications from the integral and array representations, including the minor inequalities and the final strict log-concavity argument. The random convex-hull event itself and its identification with those formulas are outside the formalization.</p><div class="refs"><a href="https://github.com/mathinfty/gaussian-radon-partitions/blob/bb7c0b809dde039c8011776979bcf62c94a85621/verification/lean/Scope.md">Assumptions and theorems ↗</a></div></div>
+<div class="end"><a href="papers/gaussian-radon-partitions.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/gaussian-radon-partitions">Repository ↗</a> <a href="#gaussian-radon-partitions">Permalink #</a></div>
+</article>
+<article data-topic="Order theory" id="monotone-paths" data-level="0">
+<div class="meta"><span>11 &nbsp; Order theory</span><small>Conjecture 6.5 and Question 1</small></div>
+<h2><a href="papers/monotone-paths.pdf">Monotone paths for higher convex orders</a></h2>
+<h3>Problem</h3><p>Brady (2011) asked whether comparable lists in any higher convex order can be joined monotonically while the lower power sums stay fixed. Schubr (2026) asked when a comparison of sums implies the corresponding polynomial inequalities.</p>
+<div class="refs"><a href="https://arxiv.org/pdf/1108.5249#page=13">Brady · 2011 · Conj. 6.5 ↗</a> <a href="https://research.luminaryoddities.org/LO-2026-0723/v/1/files/real_rooted_polynomials_bernoulli_sums_power_sums_ed1.pdf#page=11">Schubr · 2026 · Q. 1 ↗</a></div>
+<h3>Result</h3><p>The paper constructs a continuous path of constant ℓ¹ speed with every coordinate monotone. For Schubr’s question with k ≥ 3, the comparison holds for every length on the real line. On any proper interval containing at least two points, the exact condition is n ≤ k + 2.</p>
+<div class="scope"><h3>Main results in Lean</h3><p>Lean proves the simultaneous path theorem, the equivalence of truncated-power and derivative tests, Brady’s conjecture and the interval classification. It also constructs counterexamples above the cutoff, including a reversal of a binomial moment.</p><div class="refs"><a href="https://github.com/mathinfty/higher-convex-orders/blob/4dbe9db7004e473597206b6c49ca48686e4d573e/lean/HigherConvexity.lean#L2382">Brady’s conjecture ↗</a> <a href="https://github.com/mathinfty/higher-convex-orders/blob/4dbe9db7004e473597206b6c49ca48686e4d573e/lean/HigherConvexity.lean#L5881-L5917">Interval classification ↗</a></div></div>
+<div class="end"><a href="papers/monotone-paths.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/higher-convex-orders">Repository ↗</a> <a href="#monotone-paths">Permalink #</a></div>
+</article>
+<article data-topic="Order theory" id="coefficientwise-comparison" data-level="0">
+<div class="meta"><span>12 &nbsp; Order theory</span><small>Converse of Theorem 9</small></div>
+<h2><a href="papers/coefficientwise-comparison.pdf">Coefficientwise comparison of products of truncated exponentials</a></h2>
+<h3>Problem</h3><p>Klemeš (2008) proved that coefficientwise comparison of products of truncated exponentials implies a family of logarithmic inequalities. He asked whether the logarithmic inequalities also imply every coefficient comparison.</p>
+<div class="refs"><a href="https://arxiv.org/pdf/0806.2686#page=8">Klemeš · 2008 · Original question ↗</a> <a href="https://arxiv.org/pdf/0806.2686#page=36">Converse of Theorem 9 ↗</a> <a href="https://arxiv.org/pdf/1002.3938#page=18">Later discussion · 2010 ↗</a></div>
+<h3>Result</h3><p>The converse holds for nonnegative vectors of arbitrary lengths, including repeated or zero entries, without equal sums. Each pair admits a finite algebraic test. No single finite family of real scores works for all positive decreasing triples.</p>
+<div class="scope"><h3>Main results in Lean</h3><p>Lean checks the equivalence in the original integral and coefficient formulations. The extended file covers finite tests, determining sets of coefficients, infinite sequences and stochastic comparison of multinomial maxima.</p><div class="refs"><a href="https://github.com/mathinfty/klemes-orders/blob/9e2938490a48a9eff6a815b79feae59b5256006f/lean/KlemesCore.lean#L2630">Original formulation ↗</a> <a href="https://github.com/mathinfty/klemes-orders/blob/9e2938490a48a9eff6a815b79feae59b5256006f/Comparison.md">Declaration index ↗</a></div></div>
+<div class="end"><a href="papers/coefficientwise-comparison.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/klemes-orders">Repository ↗</a> <a href="#coefficientwise-comparison">Permalink #</a></div>
+</article>
+<article data-topic="Order theory" id="smooth-monotone-paths" data-level="0">
+<div class="meta"><span>13 &nbsp; Order theory</span><small>Conjecture 16 and Example 1(a)</small></div>
+<h2><a href="papers/smooth-monotone-paths.pdf">Smooth monotone paths and sharp cubic estimates for the Klemeš order</a></h2>
+<h3>Problem</h3><p>Klemeš (2008) asked whether nonnegative ordered minors of a family’s gradient matrix guarantee a continuously differentiable monotone path between comparable points. His logarithmic order was a specific test case.</p>
+<div class="refs"><a href="https://arxiv.org/pdf/0806.2686#page=36">Klemeš · 2008 · Conj. 16 and Example 1(a) ↗</a></div>
+<h3>Result</h3><p>The logarithmic family admits smooth monotone paths with at most 2n − 2 elementary moves for n ≥ 2. The general conjecture fails even for two smooth functions in the plane. The example admits a Lipschitz path, so the regularity requirement matters.</p>
+<div class="scope"><h3>Main results in Lean</h3><p>Lean checks smooth interpolation, the finite move bounds, cubic displacement estimates, Hölder regularity and the planar counterexample to a continuously differentiable path.</p><div class="refs"><a href="https://github.com/mathinfty/klemes-orders/blob/9e2938490a48a9eff6a815b79feae59b5256006f/lean/KlemesSmooth.lean#L4166">Path theorem ↗</a> <a href="https://github.com/mathinfty/klemes-orders/blob/9e2938490a48a9eff6a815b79feae59b5256006f/lean/KlemesCounterexamples.lean#L750">Counterexample ↗</a> <a href="https://github.com/mathinfty/klemes-orders/blob/9e2938490a48a9eff6a815b79feae59b5256006f/Paths.md">Declaration index ↗</a></div></div>
+<div class="end"><a href="papers/smooth-monotone-paths.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/klemes-orders">Repository ↗</a> <a href="#smooth-monotone-paths">Permalink #</a></div>
+</article></div></main><footer><p>These preprints have not been peer reviewed.</p><a href="#top">Back to top ↑</a></footer>
+<dialog id="about" aria-labelledby="heading"><h2 id="heading">About Mathinfty</h2><p>This collection brings together unsigned mathematical preprints. Each PDF contains the full argument and references. The source links lead to the original repositories, which may include author information.</p><p>AI tools assisted with the research and writing. Some repositories include Lean proofs or computational checks. Each repository describes which results these checks cover.</p><button onclick="this.closest('dialog').close()">Close</button></dialog>
+
+<script>
+const form=document.querySelector('form'), [query,level,total]=form.elements;
+const papers=[...document.querySelectorAll('article')], links=[...document.querySelectorAll('.rail a')];
+const clean=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/ł/g,'l').replace(/[^a-z0-9]+/g,' ').trim();
+const corpus=papers.map((p,i)=>clean(p.textContent+' '+links[i].textContent));
+function active(){
+ let n=papers.findLastIndex(p=>!p.hidden && p.getBoundingClientRect().top<innerHeight*.32);
+ if(n<0)n=papers.findIndex(p=>!p.hidden);
+ links.forEach((a,i)=>{if(n===i)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
+}
+function filter(){
+ const terms=clean(query.value).split(/ +/);let count=0;
+ papers.forEach((p,i)=>{
+ p.hidden=links[i].hidden=!!(level.value && level.value!==p.dataset.level)||!terms.every(t=>corpus[i].includes(t));
+ if(!p.hidden)count++;
+ });
+ total.value=count+(count===1?' paper':' papers');document.querySelector('#empty').hidden=count!==0;active()
+}
+function reset(){form.reset();filter()}
+form.onsubmit=e=>e.preventDefault();form.oninput=()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search);filter()};
+document.querySelector('#clear').onclick=()=>{reset();query.focus()};
+document.querySelector('#info').onclick=e=>{e.preventDefault();document.querySelector('dialog').showModal()};
+window.addEventListener('scroll',active,{passive:true});
+function jump(){const target=document.getElementById(location.hash.slice(1));if(target?.hidden && document.activeElement!==query && document.activeElement!==level){reset();target.scrollIntoView()}active()}
+window.onpageshow=()=>{filter();jump()};window.onhashchange=jump;
+</script></body></html>
