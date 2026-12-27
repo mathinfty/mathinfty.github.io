@@ -32,6 +32,8 @@ article{--tone:#305acb;display:grid;grid-template-columns:100px 1fr 97px;gap:30p
 [data-topic="Combinatorics"]{--tone:#bc502a}
 [data-topic="Probability"]{--tone:#ae3873}
 [data-topic="Order theory"]{--tone:#396c38}
+[data-topic="Complex analysis"]{--tone:#216994}
+[data-topic="Total positivity"]{--tone:#923b2b}
 .plot{color:var(--tone);background:color-mix(in srgb,currentColor 8%,white);border-radius:15px;padding:6px;aspect-ratio:1;display:grid;place-items:center}
 .plot svg{width:100%}
 .meta{justify-content:flex-start;gap:12px}
