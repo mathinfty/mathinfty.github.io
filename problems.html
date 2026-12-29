@@ -5,34 +5,44 @@
 <section><div><h1>Problems <em>&amp; Results</em></h1>
 <p>Trace each question to its source, read the result and see exactly which steps were checked in Lean.</p></div><img src="curve.svg?v=2" alt=""></section></div>
 <main><div class="rail"><div class="sticky"><h2>On this page</h2><nav aria-label="Paper index">
-<a href="#fekete"><b>01</b>Fekete points</a>
-<a href="#positivity"><b>02</b>Coefficient positivity</a>
-<a href="#sharp"><b>03</b>First sign change</a>
-<a href="#minors"><b>04</b>Toeplitz minors</a>
-<a href="#curvature"><b>05</b>Smallest gap</a>
-<a href="#critical"><b>06</b>Collision divisor</a>
-<a href="#levels"><b>07</b>First two levels</a>
-<a href="#powers"><b>08</b>Multiplicative powers</a>
-<a href="#zeros"><b>09</b>Sidi polynomials</a>
-<a href="#thresholds"><b>10</b>Appell thresholds</a>
-<a href="#freeprofile"><b>11</b>Hermite contraction</a>
-<a href="#rates"><b>12</b>Finite-degree gap</a>
-<a href="#stability"><b>13</b>Uniform stability</a>
-<a href="#stars"><b>14</b>Two-coloured stars</a>
-<a href="#thorin"><b>15</b>Thorin laws</a>
-<a href="#sharp-transport"><b>16</b>Sharp transport bounds</a>
-<a href="#quadratic-range"><b>17</b>Support sizes on the line</a>
-<a href="#euclidean-range"><b>18</b>Euclidean range</a>
-<a href="#gaussian-radon-partitions"><b>19</b>Gaussian Radon partitions</a>
-<a href="#monotone-paths"><b>20</b>Higher convex orders</a>
-<a href="#coefficientwise-comparison"><b>21</b>Coefficient comparison</a>
-<a href="#smooth-monotone-paths"><b>22</b>Smooth monotone paths</a></nav></div></div>
+<a href="#corners"><b>01</b>Corner limits</a>
+<a href="#fekete"><b>02</b>Fekete points</a>
+<a href="#positivity"><b>03</b>Coefficient positivity</a>
+<a href="#sharp"><b>04</b>First sign change</a>
+<a href="#minors"><b>05</b>Toeplitz minors</a>
+<a href="#curvature"><b>06</b>Smallest gap</a>
+<a href="#critical"><b>07</b>Collision divisor</a>
+<a href="#levels"><b>08</b>First two levels</a>
+<a href="#powers"><b>09</b>Multiplicative powers</a>
+<a href="#zeros"><b>10</b>Sidi polynomials</a>
+<a href="#thresholds"><b>11</b>Appell thresholds</a>
+<a href="#freeprofile"><b>12</b>Hermite contraction</a>
+<a href="#rates"><b>13</b>Finite-degree gap</a>
+<a href="#stability"><b>14</b>Uniform stability</a>
+<a href="#stars"><b>15</b>Two-coloured stars</a>
+<a href="#thorin"><b>16</b>Thorin laws</a>
+<a href="#sharp-transport"><b>17</b>Sharp transport bounds</a>
+<a href="#quadratic-range"><b>18</b>Support sizes on the line</a>
+<a href="#euclidean-range"><b>19</b>Euclidean range</a>
+<a href="#gaussian-radon-partitions"><b>20</b>Gaussian Radon partitions</a>
+<a href="#monotone-paths"><b>21</b>Higher convex orders</a>
+<a href="#coefficientwise-comparison"><b>22</b>Coefficient comparison</a>
+<a href="#smooth-monotone-paths"><b>23</b>Smooth monotone paths</a></nav></div></div>
 <div class="reading"><div class="note"><p>Dates refer to the cited versions. “Follow-up” marks a question developed in the paper from earlier results. The summaries describe preprint claims and the scope of the linked code. Lean checks formal statements under their stated assumptions. It cannot establish historical priority.</p></div>
 <form role="search"><label><input type="search" aria-label="Search authors, questions and papers" placeholder="Search authors, questions or papers"></label>
-<select aria-label="Lean coverage"><option value="">All Lean coverage</option><option value="0">Main results in Lean</option><option value="1">Selected steps in Lean</option><option value="2">No Lean proof</option></select><output aria-live="polite">22 papers</output></form>
+<select aria-label="Lean coverage"><option value="">All Lean coverage</option><option value="0">Main results in Lean</option><option value="1">Selected steps in Lean</option><option value="2">No Lean proof</option></select><output aria-live="polite">23 papers</output></form>
 <div id="empty" hidden>No matching papers. <button type="reset" id="clear">Clear filters</button></div>
+<article data-topic="Complex analysis" id="corners" data-level="2" data-search="Johansson Viklund 1.8 free energy Loewner Grunsky Fekete Pommerenke Szego Meixner Pollaczek zeta Laplacian">
+<div class="meta"><span>01 &nbsp; Complex analysis</span><small>Conjecture 1.8</small></div>
+<h2><a href="papers/corners.pdf">Finite parts of the Grunsky determinant and the Loewner and Fekete–Pommerenke energies at corners</a></h2>
+<h3>Problem</h3><p>For a domain bounded by analytic arcs, Johansson and Viklund found the logarithmic terms in a planar Coulomb gas and in the energy of exterior equipotentials. Does each remainder converge? How does the choice of cutoff affect the limit?</p>
+<div class="refs"><a href="https://arxiv.org/pdf/2309.00308v2#page=7">Johansson &amp; Viklund · Conj. 1.8 ↗</a> <a href="https://doi.org/10.1007/s00222-026-01417-5">Inventiones · 2026 ↗</a></div>
+<h3>Result</h3><p>Both remainders converge. The hard Grunsky cutoff and the equipotential cutoff for Loewner energy differ by a strictly positive contribution from each corner. A two-arc example reduces this correction to one-dimensional integrals. If only neighborhoods of the corners have analytic sides, the paper gives a necessary and sufficient condition for finiteness.</p>
+<div class="scope"><h3>No Lean proof</h3><p>The first ten pages prove the limits and compare cutoffs. The remaining arguments identify geometric constants, prove the converse and evaluate the correction. Six numerical programs check selected formulas on sectors, polygons and domains bounded by two circular arcs.</p><div class="refs"><a href="https://github.com/mathinfty/grunsky-corner-limits/blob/ef7381359557095fc93927bc87d9e6cd94f887dd/corners.tex">Proofs ↗</a> <a href="https://github.com/mathinfty/grunsky-corner-limits/blob/ef7381359557095fc93927bc87d9e6cd94f887dd/CHECKS.md">Checks ↗</a> <a href="https://github.com/mathinfty/grunsky-corner-limits/blob/ef7381359557095fc93927bc87d9e6cd94f887dd/LITERATURE.md">Prior work ↗</a></div></div>
+<div class="end"><a href="papers/corners.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/grunsky-corner-limits">Repository ↗</a> <a href="#corners">Permalink #</a></div>
+</article>
 <article data-topic="Complex analysis" id="fekete" data-level="2" data-search="Johansson Viklund Fekete WP 1.12 Loewner zero temperature">
-<div class="meta"><span>01 &nbsp; Complex analysis</span><small>Conjecture 1.12</small></div>
+<div class="meta"><span>02 &nbsp; Complex analysis</span><small>Conjecture 1.12</small></div>
 <h2><a href="papers/fekete.pdf">Fekete discriminants on Weil–Petersson quasicircles</a></h2>
 <h3>Problem</h3><p>Does the Weil–Petersson condition force the normalized log discriminants of Fekete points to stay bounded and converge to one eighth of the Fekete–Pommerenke energy?</p>
 <div class="refs"><a href="https://arxiv.org/pdf/2309.00308v2#page=8">Johansson &amp; Viklund · Conj. 1.12 ↗</a> <a href="https://doi.org/10.1007/s00222-026-01417-5">Inventiones · 2026 ↗</a></div>
@@ -41,7 +51,7 @@
 <div class="end"><a href="papers/fekete.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/fekete-discriminants">Repository ↗</a> <a href="#fekete">Permalink #</a></div>
 </article>
 <article data-topic="Polynomials" id="positivity" data-level="0" data-search="Sokal conjecture 1 Lean integer arrays">
-<div class="meta"><span>02 &nbsp; Polynomials</span><small>Conjecture 1</small></div>
+<div class="meta"><span>03 &nbsp; Polynomials</span><small>Conjecture 1</small></div>
 <h2><a href="papers/positivity.pdf">Positivity of the reduced binomial discriminant</a></h2>
 <h3>Problem</h3><p>Sokal removed the forced factors at zero and one from the discriminant of a deformed binomial polynomial. He conjectured that every coefficient of the remaining polynomial is strictly positive.</p>
 <div class="refs"><a href="https://semflajolet.math.cnrs.fr/wp-content/uploads/2022/03/Sokal-slides-IHP.pdf#page=34">Sokal · 2014 · slide 33 ↗</a> <a href="https://www.qmul.ac.uk/maths/media/maths/research/sokal.pdf#page=35">Sokal · 2015 · Conjs. 1–2 ↗</a></div>
@@ -50,7 +60,7 @@
 <div class="end"><a href="papers/positivity.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/binomial-discriminant">Repository ↗</a> <a href="#positivity">Permalink #</a></div>
 </article>
 <article data-topic="Total positivity" id="sharp" data-level="2" data-search="Sokal Toeplitz Pearcey Airy Pólya frequency">
-<div class="meta"><span>03 &nbsp; Total positivity</span><small>Follow-up</small></div>
+<div class="meta"><span>04 &nbsp; Total positivity</span><small>Follow-up</small></div>
 <h2><a href="papers/sharp.pdf">The first loss of total positivity for the reduced binomial discriminant</a></h2>
 <h3>Problem</h3><p>Form a Toeplitz matrix by shifting the coefficients of Sokal&rsquo;s reduced discriminant one place at a time. How large can a minor be before a negative one appears? Where does the sign first change?</p>
 <div class="refs"><a href="https://semflajolet.math.cnrs.fr/wp-content/uploads/2022/03/Sokal-slides-IHP.pdf#page=34">Sokal · 2014 · slide 33 ↗</a> <a href="#minors">Linear bounds ↗</a> <a href="https://research.luminaryoddities.org/LO-2026-0682/v/15/files/sokal_minimal_collision_angle_two_clusters_ed15.pdf#page=35">Schubr · ed. 15 · Thm. 5.9 ↗</a> <a href="#levels">Collision levels ↗</a></div>
@@ -59,7 +69,7 @@
 <div class="end"><a href="papers/sharp.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/binomial-discriminant-threshold">Repository ↗</a> <a href="#sharp">Permalink #</a></div>
 </article>
 <article data-topic="Total positivity" id="minors" data-level="2" data-search="Sokal conjecture 2 Pólya frequency log concavity">
-<div class="meta"><span>04 &nbsp; Total positivity</span><small>Conjecture 2 · large degrees</small></div>
+<div class="meta"><span>05 &nbsp; Total positivity</span><small>Conjecture 2 · large degrees</small></div>
 <h2><a href="papers/minors.pdf">The order of total positivity of the reduced binomial discriminant</a></h2>
 <h3>Problem</h3><p>Sokal asked whether the coefficients of the reduced binomial discriminant are log-concave. This is the order-two case of a question about signs of minors of the Toeplitz matrix of coefficients.</p>
 <div class="refs"><a href="https://semflajolet.math.cnrs.fr/wp-content/uploads/2022/03/Sokal-slides-IHP.pdf#page=34">Sokal · 2014 · slide 33 ↗</a> <a href="#positivity">Coefficient positivity ↗</a></div>
@@ -68,7 +78,7 @@
 <div class="end"><a href="papers/minors.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/binomial-discriminant-minors">Repository ↗</a> <a href="#minors">Permalink #</a></div>
 </article>
 <article data-topic="Total positivity" id="curvature" data-level="2" data-search="Sokal Toeplitz variance curvature log concavity">
-<div class="meta"><span>05 &nbsp; Total positivity</span><small>Follow-up</small></div>
+<div class="meta"><span>06 &nbsp; Total positivity</span><small>Follow-up</small></div>
 <h2><a href="papers/curvature.pdf">The smallest log-concavity gap of the reduced binomial discriminant</a></h2>
 <h3>Problem</h3><p>How close do the coefficients of Sokal&rsquo;s polynomial come to equality in the three-term log-concavity inequality? Which index gives the smallest relative gap?</p>
 <div class="refs"><a href="https://semflajolet.math.cnrs.fr/wp-content/uploads/2022/03/Sokal-slides-IHP.pdf#page=34">Sokal · 2014 · slide 33 ↗</a> <a href="#minors">Toeplitz minors ↗</a></div>
@@ -77,7 +87,7 @@
 <div class="end"><a href="papers/curvature.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/binomial-discriminant-curvature">Repository ↗</a> <a href="#curvature">Permalink #</a></div>
 </article>
 <article data-topic="Complex analysis" id="critical" data-level="2" data-search="Sokal unitary Hermite Pearcey collisions Curie Weiss">
-<div class="meta"><span>06 &nbsp; Complex analysis</span><small>Follow-up</small></div>
+<div class="meta"><span>07 &nbsp; Complex analysis</span><small>Follow-up</small></div>
 <h2><a href="papers/critical.pdf">Critical asymptotics of the reduced binomial discriminant and the Pearcey collision divisor</a></h2>
 <h3>Problem</h3><p>The transition at time four for unitary Hermite polynomials and the local Pearcey approximation are known. What limit describes the discriminant, which depends on the separation of every pair of roots?</p>
 <div class="refs"><a href="https://doi.org/10.5802/ahl.227">Kabluchko · 2025 ↗</a> <a href="https://arxiv.org/abs/2612.00653">Li, Hu &amp; Wang · 2026 ↗</a> <a href="https://research.luminaryoddities.org/LO-2026-0682/v/15/files/sokal_minimal_collision_angle_two_clusters_ed15.pdf#page=35">Schubr · ed. 15 · Thm. 5.9 ↗</a></div>
@@ -86,7 +96,7 @@
 <div class="end"><a href="papers/critical.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/pearcey-collision-divisor">Repository ↗</a> <a href="#critical">Permalink #</a></div>
 </article>
 <article data-topic="Complex analysis" id="levels" data-level="2" data-search="Schubr Pearcey zero field quartic integral second collision">
-<div class="meta"><span>07 &nbsp; Complex analysis</span><small>Follow-up</small></div>
+<div class="meta"><span>08 &nbsp; Complex analysis</span><small>Follow-up</small></div>
 <h2><a href="papers/levels.pdf">The first two collision levels of the quartic Fourier integral</a></h2>
 <h3>Problem</h3><p>Schubr identified the nearest collision in the complex parameter of the quartic Fourier integral and reported a candidate at nonzero field. Is that candidate the next collision? Can any other field occur at that height?</p>
 <div class="refs"><a href="https://research.luminaryoddities.org/LO-2026-0682/v/15/files/sokal_minimal_collision_angle_two_clusters_ed15.pdf#page=35">Schubr · ed. 15 · Thm. 5.9 ↗</a> <a href="#critical">Collision divisor ↗</a></div>
@@ -95,7 +105,7 @@
 <div class="end"><a href="papers/levels.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/pearcey-collision-levels">Repository ↗</a> <a href="#levels">Permalink #</a></div>
 </article>
 <article data-topic="Free probability" id="powers" data-level="1" data-search="Schur Szegő convolution multiplier real roots Sidi">
-<div class="meta"><span>08 &nbsp; Free probability</span><small>Follow-up</small></div>
+<div class="meta"><span>09 &nbsp; Free probability</span><small>Follow-up</small></div>
 <h2><a href="papers/powers.pdf">Critical exponents for finite multiplier sequences and multiplicative convolution powers</a></h2>
 <h3>Problem</h3><p>Divide each nonnegative coefficient of a degree-n polynomial by the corresponding binomial coefficient. Which real powers of these numbers preserve real-rootedness when the binomial factors are put back? Which also preserve the order of the root parameters?</p>
 <div class="refs"><a href="https://doi.org/10.1007/s00440-021-01105-w">Marcus, Spielman &amp; Srivastava ↗</a> <a href="https://arxiv.org/pdf/2505.15575#page=13">Fujie · 2025 ↗</a></div>
@@ -104,7 +114,7 @@
 <div class="end"><a href="papers/powers.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/finite-free-multiplicative-powers">Repository ↗</a> <a href="#powers">Permalink #</a></div>
 </article>
 <article data-topic="Polynomials" id="zeros" data-level="1" data-search="Sidi Lubinsky Schubr real rootedness">
-<div class="meta"><span>09 &nbsp; Polynomials</span><small>Section 7 questions</small></div>
+<div class="meta"><span>10 &nbsp; Polynomials</span><small>Section 7 questions</small></div>
 <h2><a href="papers/zeros.pdf">The discriminant and zeros of Sidi polynomials with real exponents</a></h2>
 <h3>Problem</h3><p>Sidi and Lubinsky gave a sufficient condition for real zeros. Later questions of Schubr concern the discriminant as a function of the exponent. How many zeros leave the real axis between successive integer exponents?</p>
 <div class="refs"><a href="https://doi.org/10.1137/0720028">Sidi &amp; Lubinsky · 1983 ↗</a> <a href="https://research.luminaryoddities.org/LO-2026-0758/v/3/read">Schubr · ed. 3 · §7 ↗</a></div>
@@ -113,7 +123,7 @@
 <div class="end"><a href="papers/zeros.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/sidi-polynomial-zeros">Repository ↗</a> <a href="#zeros">Permalink #</a></div>
 </article>
 <article data-topic="Polynomials" id="thresholds" data-level="1">
-<div class="meta"><span>10 &nbsp; Polynomials</span><small>Conjecture 6.1</small></div>
+<div class="meta"><span>11 &nbsp; Polynomials</span><small>Conjecture 6.1</small></div>
 <h2><a href="papers/thresholds.pdf">Real-zero thresholds for Appell polynomials and finite free powers</a></h2>
 <h3>Problem</h3><p>In 2026, Alkan and Anaç asked whether the time beyond which all zeros of a probabilistic Appell polynomial are real grows linearly with its degree for every non-Gaussian law under their hypotheses. Shmalo proved a linear upper bound and asked for the general lower bound.</p>
 <div class="refs"><a href="https://as-proceeding.com/index.php/ijanser/article/download/3309/3143/6384#page=11">Alkan &amp; Anaç · 2026 · Conj. 6.1 ↗</a> <a href="https://github.com/yspennstate/uniform-root-bounds-in-the-finite-free-central-limit-theorem/blob/1cde7a20438a701cb523aea041d05e176fc99e49/uniform-root-bounds-in-the-finite-free-central-limit-theorem.tex#L597-L605">Shmalo · 2026 · Problem 4 ↗</a></div>
@@ -122,7 +132,7 @@
 <div class="end"><a href="papers/thresholds.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/appell-thresholds">Repository ↗</a> <a href="#thresholds">Permalink #</a></div>
 </article>
 <article data-topic="Free probability" id="freeprofile" data-level="1">
-<div class="meta"><span>11 &nbsp; Free probability</span><small>Open problem 1</small></div>
+<div class="meta"><span>12 &nbsp; Free probability</span><small>Open problem 1</small></div>
 <h2><a href="papers/freeprofile.pdf">Quadratic transport expansions for free and finite free sums</a></h2>
 <h3>Problem</h3><p>Shmalo (2026) asked how large a ball around the Hermite roots still contracts in one normalized finite free self-convolution. Hashemi and Hyun (2026) also asked how many iterations bring arbitrary standardized inputs into a prescribed neighborhood.</p>
 <div class="refs"><a href="https://github.com/yspennstate/uniform-root-bounds-in-the-finite-free-central-limit-theorem/blob/1cde7a20438a701cb523aea041d05e176fc99e49/uniform-root-bounds-in-the-finite-free-central-limit-theorem.tex#L597-L605">Shmalo · 2026 · Problem 1 ↗</a> <a href="https://arxiv.org/pdf/2609.10367v1#page=38">Hashemi &amp; Hyun · 2026 · Q. 8.5 ↗</a></div>
@@ -131,7 +141,7 @@
 <div class="end"><a href="papers/freeprofile.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/semicircle-transport">Repository ↗</a> <a href="#freeprofile">Permalink #</a></div>
 </article>
 <article data-topic="Free probability" id="rates" data-level="0">
-<div class="meta"><span>12 &nbsp; Free probability</span><small>Follow-up question</small></div>
+<div class="meta"><span>13 &nbsp; Free probability</span><small>Follow-up question</small></div>
 <h2><a href="papers/rates.pdf">The finite-degree gap in finite free contraction</a></h2>
 <h3>Problem</h3><p>Hashemi and Hyun (2026) asked for a positive stability constant in each degree. The companion stability paper found the limiting rescaled constant. This paper asks a further question. How fast does the optimal constant approach that limit?</p>
 <div class="refs"><a href="https://arxiv.org/pdf/2609.10367v1#page=36">Hashemi &amp; Hyun · 2026 · Eq. (100) ↗</a> <a href="papers/stability.pdf">Companion stability paper · 2026 ↗</a></div>
@@ -140,7 +150,7 @@
 <div class="end"><a href="papers/rates.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/finite-free-rates">Repository ↗</a> <a href="#rates">Permalink #</a></div>
 </article>
 <article data-topic="Free probability" id="stability" data-level="0">
-<div class="meta"><span>13 &nbsp; Free probability</span><small>Conjecture 8.1</small></div>
+<div class="meta"><span>14 &nbsp; Free probability</span><small>Conjecture 8.1</small></div>
 <h2><a href="papers/stability.pdf">The sharp uniform constant for finite free contraction</a></h2>
 <h3>Problem</h3><p>Hashemi and Hyun (2026) proved the cubic case. For every degree n ≥ 3, does the derivative of the finite free root map contract uniformly away from translations and common dilation, after accounting for the two input variances?</p>
 <div class="refs"><a href="https://arxiv.org/pdf/2609.10367v1#page=36">Hashemi &amp; Hyun · 2026 · Conj. 8.1 ↗</a></div>
@@ -149,7 +159,7 @@
 <div class="end"><a href="papers/stability.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/finite-free-stability">Repository ↗</a> <a href="#stability">Permalink #</a></div>
 </article>
 <article data-topic="Combinatorics" id="stars" data-level="1">
-<div class="meta"><span>14 &nbsp; Combinatorics</span><small>Question 3</small></div>
+<div class="meta"><span>15 &nbsp; Combinatorics</span><small>Question 3</small></div>
 <h2><a href="papers/stars.pdf">Fixed-density semi-inducibility of all two-coloured stars</a></h2>
 <h3>Problem</h3><p>Balogh, Lidický, Mubayi, Pfender and Volec (2026) asked whether their candidate graph families attain the largest limiting density of a star with a red and b blue edges at every prescribed red edge density. Deng and Hou completed the four-vertex case in 2026.</p>
 <div class="refs"><a href="https://arxiv.org/pdf/2601.03433#page=6">Balogh et al. · 2026 · Q. 3 ↗</a> <a href="https://arxiv.org/pdf/2606.23351">Deng &amp; Hou · 2026 ↗</a></div>
@@ -158,7 +168,7 @@
 <div class="end"><a href="papers/stars.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/two-colour-stars">Repository ↗</a> <a href="#stars">Permalink #</a></div>
 </article>
 <article data-topic="Probability" id="thorin" data-level="2">
-<div class="meta"><span>15 &nbsp; Probability</span><small>Remark 5(b) and Conjecture 2</small></div>
+<div class="meta"><span>16 &nbsp; Probability</span><small>Remark 5(b) and Conjecture 2</small></div>
 <h2><a href="papers/thorin.pdf">Sharp stochastic orders for beta-prime Thorin laws and powers of Tricomi functions</a></h2>
 <h3>Problem</h3><p>Ferreira and Simon (2021 preprint, 2023 journal article) asked about stochastic comparison of normalized beta-prime Thorin laws at b = 1/2. They also conjectured a necessary and sufficient condition for complete monotonicity of a doubling quotient of Tricomi functions.</p>
 <div class="refs"><a href="https://arxiv.org/pdf/2108.09244v2#page=14">Ferreira &amp; Simon · Remark 5(b) ↗</a> <a href="https://arxiv.org/pdf/2108.09244v2#page=26">Conjecture 2 ↗</a> <a href="https://doi.org/10.5281/zenodo.24686469">Kao · 2026 · Counterexamples ↗</a></div>
@@ -167,7 +177,7 @@
 <div class="end"><a href="papers/thorin.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/thorin-orders">Repository ↗</a> <a href="#thorin">Permalink #</a></div>
 </article>
 <article data-topic="Transport" id="sharp-transport" data-level="0">
-<div class="meta"><span>16 &nbsp; Transport</span><small>Sharpness and extensions</small></div>
+<div class="meta"><span>17 &nbsp; Transport</span><small>Sharpness and extensions</small></div>
 <h2><a href="papers/sharp-transport.pdf">Sharp Wasserstein–Zolotarev inequalities on the line</a></h2>
 <h3>Problem</h3><p>Rio (2009) gave bounds comparing Wasserstein and Zolotarev distances. Are the constants optimal at noninteger orders between one and three? The paper also asks how the derivative bound in Bobkov’s interval comparison affects the best constant.</p>
 <div class="refs"><a href="https://doi.org/10.1214/08-AIHP187">Rio · 2009 · Thm. 3.1 ↗</a> <a href="https://www-users.cse.umn.edu/~bobko001/preprints/Zolotarev-type.distances.2.pdf">Bobkov · 2025 · Thm. 1.3 ↗</a> <a href="https://github.com/xarryzero/information-retention/blob/da3acb76c56e7fb546185c63726e61e9eb8cbbb3/papers/04-RioInequality/Note.pdf">Zhang &amp; Zhao · 2026 ↗</a> <a href="https://github.com/blakestone-x/math/blob/16b1da32f3db2d7d8dbf8f50fb9ed6e8ad5d6422/Analysis/Morgenshtern-Candes-Sharp-Positive-Superresolution-20261226/Moments/Rio/line.tex#L11-L38">Related 2026 proof ↗</a></div>
@@ -176,7 +186,7 @@
 <div class="end"><a href="papers/sharp-transport.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/wasserstein-zolotarev">Repository ↗</a> <a href="#sharp-transport">Permalink #</a></div>
 </article>
 <article data-topic="Transport" id="quadratic-range" data-level="0">
-<div class="meta"><span>17 &nbsp; Transport</span><small>Follow-up question</small></div>
+<div class="meta"><span>18 &nbsp; Transport</span><small>Follow-up question</small></div>
 <h2><a href="papers/quadratic-range.pdf">The range of the second Zolotarev distance and minimum support sizes</a></h2>
 <h3>Problem</h3><p>The companion 2026 paper gives sharp endpoints when both variances and the quadratic transport cost are fixed. This paper asks which intermediate values of the second Zolotarev distance occur on the line and how many atoms each requires. Zhang and Zhao (2026) considered a different support problem about approaching a sharp ratio.</p>
 <div class="refs"><a href="papers/sharp-transport.pdf">Companion bounds · 2026 · Thm. 1.3 ↗</a> <a href="https://github.com/xarryzero/information-retention/blob/da3acb76c56e7fb546185c63726e61e9eb8cbbb3/papers/04-RioInequality/Note.pdf">Zhang &amp; Zhao · 2026 · Thm. 2 ↗</a></div>
@@ -185,7 +195,7 @@
 <div class="end"><a href="papers/quadratic-range.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/zolotarev-range">Repository ↗</a> <a href="#quadratic-range">Permalink #</a></div>
 </article>
 <article data-topic="Transport" id="euclidean-range" data-level="0">
-<div class="meta"><span>18 &nbsp; Transport</span><small>Follow-up question</small></div>
+<div class="meta"><span>19 &nbsp; Transport</span><small>Follow-up question</small></div>
 <h2><a href="papers/euclidean-range.pdf">The range of the second Zolotarev distance in Euclidean space</a></h2>
 <h3>Problem</h3><p>Bołbotowski and Bouchitté (2025) proved sharp Euclidean comparisons. This 2026 paper asks for the exact range of the second Zolotarev distance after fixing both second moments and the quadratic transport cost for centered laws. Does higher dimension change endpoint attainment?</p>
 <div class="refs"><a href="https://arxiv.org/pdf/2511.00232">Bołbotowski &amp; Bouchitté · 2025 ↗</a> <a href="papers/quadratic-range.pdf">One-dimensional range · 2026 ↗</a></div>
@@ -194,7 +204,7 @@
 <div class="end"><a href="papers/euclidean-range.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/euclidean-zolotarev">Repository ↗</a> <a href="#euclidean-range">Permalink #</a></div>
 </article>
 <article data-topic="Probability" id="gaussian-radon-partitions" data-level="1">
-<div class="meta"><span>19 &nbsp; Probability</span><small>Two conjectures</small></div>
+<div class="meta"><span>20 &nbsp; Probability</span><small>Two conjectures</small></div>
 <h2><a href="papers/gaussian-radon-partitions.pdf">Strict log-concavity of Gaussian Radon partition probabilities</a></h2>
 <h3>Problem</h3><p>Chan, Kalai, Narayanan, Ter-Saakov and White (2025) asked whether the probability that two prescribed groups of Gaussian points have intersecting convex hulls is log-concave in the group size. White (2025) asked whether it increases strictly as the sizes approach balance.</p>
 <div class="refs"><a href="https://arxiv.org/pdf/2507.01353#page=16">Chan et al. · 2025 · Conj. 7.2 ↗</a> <a href="https://arxiv.org/pdf/2507.05449#page=13">White · 2025 · Conj. 3.9 ↗</a></div>
@@ -203,7 +213,7 @@
 <div class="end"><a href="papers/gaussian-radon-partitions.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/gaussian-radon-partitions">Repository ↗</a> <a href="#gaussian-radon-partitions">Permalink #</a></div>
 </article>
 <article data-topic="Order theory" id="monotone-paths" data-level="0">
-<div class="meta"><span>20 &nbsp; Order theory</span><small>Conjecture 6.5 and Question 1</small></div>
+<div class="meta"><span>21 &nbsp; Order theory</span><small>Conjecture 6.5 and Question 1</small></div>
 <h2><a href="papers/monotone-paths.pdf">Monotone paths for higher convex orders</a></h2>
 <h3>Problem</h3><p>Brady (2011) asked whether comparable lists in any higher convex order can be joined monotonically while the lower power sums stay fixed. Schubr (2026) asked when a comparison of sums implies the corresponding polynomial inequalities.</p>
 <div class="refs"><a href="https://arxiv.org/pdf/1108.5249#page=13">Brady · 2011 · Conj. 6.5 ↗</a> <a href="https://research.luminaryoddities.org/LO-2026-0723/v/1/files/real_rooted_polynomials_bernoulli_sums_power_sums_ed1.pdf#page=11">Schubr · 2026 · Q. 1 ↗</a></div>
@@ -212,7 +222,7 @@
 <div class="end"><a href="papers/monotone-paths.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/higher-convex-orders">Repository ↗</a> <a href="#monotone-paths">Permalink #</a></div>
 </article>
 <article data-topic="Order theory" id="coefficientwise-comparison" data-level="0">
-<div class="meta"><span>21 &nbsp; Order theory</span><small>Converse of Theorem 9</small></div>
+<div class="meta"><span>22 &nbsp; Order theory</span><small>Converse of Theorem 9</small></div>
 <h2><a href="papers/coefficientwise-comparison.pdf">Coefficientwise comparison of products of truncated exponentials</a></h2>
 <h3>Problem</h3><p>Klemeš (2008) proved that coefficientwise comparison of products of truncated exponentials implies a family of logarithmic inequalities. He asked whether the logarithmic inequalities also imply every coefficient comparison.</p>
 <div class="refs"><a href="https://arxiv.org/pdf/0806.2686#page=8">Klemeš · 2008 · Original question ↗</a> <a href="https://arxiv.org/pdf/0806.2686#page=36">Converse of Theorem 9 ↗</a> <a href="https://arxiv.org/pdf/1002.3938#page=18">Later discussion · 2010 ↗</a></div>
@@ -221,7 +231,7 @@
 <div class="end"><a href="papers/coefficientwise-comparison.pdf">Read paper ↗</a> <a href="https://github.com/mathinfty/klemes-orders">Repository ↗</a> <a href="#coefficientwise-comparison">Permalink #</a></div>
 </article>
 <article data-topic="Order theory" id="smooth-monotone-paths" data-level="0">
-<div class="meta"><span>22 &nbsp; Order theory</span><small>Conjecture 16 and Example 1(a)</small></div>
+<div class="meta"><span>23 &nbsp; Order theory</span><small>Conjecture 16 and Example 1(a)</small></div>
 <h2><a href="papers/smooth-monotone-paths.pdf">Smooth monotone paths and sharp cubic estimates for the Klemeš order</a></h2>
 <h3>Problem</h3><p>Klemeš (2008) asked whether nonnegative ordered minors of a family’s gradient matrix guarantee a continuously differentiable monotone path between comparable points. His logarithmic order was a specific test case.</p>
 <div class="refs"><a href="https://arxiv.org/pdf/0806.2686#page=36">Klemeš · 2008 · Conj. 16 and Example 1(a) ↗</a></div>
